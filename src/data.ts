@@ -149,8 +149,8 @@ export const members: Member[] = [
 		avatarType: "github",
 		avatar: "Fgaoxing",
 		github: "Fgaoxing",
-		website: "https://www.yt-blog.top/",
-		feed: "https://www.yt-blog.top/atom.xml",
+		website: "https://www.fgx0.cn/",
+		feed: "https://www.fgx0.cn/atom.xml",
 	},
 	{
 		name: "Chinyuan Tai",
